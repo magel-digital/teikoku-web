@@ -1,0 +1,349 @@
+{
+ "frames": {
+  "atalaya": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 232,
+    "h": 376
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 376
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 376
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "canteria": {
+   "frame": {
+    "x": 712,
+    "y": 948,
+    "w": 232,
+    "h": 211
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 211
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 211
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "casa": {
+   "frame": {
+    "x": 592,
+    "y": 711,
+    "w": 232,
+    "h": 226
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 226
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 226
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "corral": {
+   "frame": {
+    "x": 240,
+    "y": 948,
+    "w": 232,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 216
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "dardos": {
+   "frame": {
+    "x": 356,
+    "y": 384,
+    "w": 348,
+    "h": 302
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 302
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 302
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "escuela": {
+   "frame": {
+    "x": 592,
+    "y": 4,
+    "w": 348,
+    "h": 325
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 325
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 325
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "granero": {
+   "frame": {
+    "x": 708,
+    "y": 384,
+    "w": 232,
+    "h": 276
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 276
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 276
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "lenera": {
+   "frame": {
+    "x": 356,
+    "y": 711,
+    "w": 232,
+    "h": 232
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 232
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 232
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "mercado": {
+   "frame": {
+    "x": 4,
+    "y": 711,
+    "w": 348,
+    "h": 233
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 233
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 233
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "milpa": {
+   "frame": {
+    "x": 4,
+    "y": 948,
+    "w": 232,
+    "h": 222
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 222
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 222
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "mina": {
+   "frame": {
+    "x": 476,
+    "y": 948,
+    "w": 232,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 216
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "principal": {
+   "frame": {
+    "x": 240,
+    "y": 4,
+    "w": 348,
+    "h": 340
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 340
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 340
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "puesto": {
+   "frame": {
+    "x": 4,
+    "y": 1174,
+    "w": 232,
+    "h": 209
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 209
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 209
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "templo": {
+   "frame": {
+    "x": 4,
+    "y": 384,
+    "w": 348,
+    "h": 323
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 323
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 323
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  }
+ },
+ "meta": {
+  "image": "nordicos-pacto.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1024,
+   "h": 2048
+  },
+  "scale": "1"
+ }
+}

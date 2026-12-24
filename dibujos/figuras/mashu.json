@@ -1,0 +1,109 @@
+{
+ "frames": {
+  "hombre_escorpion": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 170,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "hombre_escorpion-equipo": {
+   "frame": {
+    "x": 4,
+    "y": 211,
+    "w": 170,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "hombre_escorpion-espalda": {
+   "frame": {
+    "x": 4,
+    "y": 418,
+    "w": 160,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 160,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "hombre_escorpion-espalda-equipo": {
+   "frame": {
+    "x": 4,
+    "y": 625,
+    "w": 160,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 160,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  }
+ },
+ "meta": {
+  "image": "mashu.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 256,
+   "h": 1024
+  },
+  "scale": "1"
+ }
+}

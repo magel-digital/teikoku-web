@@ -2,8 +2,8 @@
  "frames": {
   "ashigaru_resortes": {
    "frame": {
-    "x": 256,
-    "y": 1543,
+    "x": 1714,
+    "y": 947,
     "w": 203,
     "h": 201
    },
@@ -24,10 +24,58 @@
     "y": 0.97
    }
   },
+  "barca_de_saqueo": {
+   "frame": {
+    "x": 4,
+    "y": 402,
+    "w": 289,
+    "h": 290
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 289,
+    "h": 290
+   },
+   "sourceSize": {
+    "w": 289,
+    "h": 290
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "barca_de_saqueo-equipo": {
+   "frame": {
+    "x": 297,
+    "y": 402,
+    "w": 289,
+    "h": 290
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 289,
+    "h": 290
+   },
+   "sourceSize": {
+    "w": 289,
+    "h": 290
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
   "barca_pasaje_japonesa": {
    "frame": {
-    "x": 289,
-    "y": 800,
+    "x": 4,
+    "y": 696,
     "w": 290,
     "h": 247
    },
@@ -50,8 +98,8 @@
   },
   "barca_pasaje_japonesa-equipo": {
    "frame": {
-    "x": 583,
-    "y": 800,
+    "x": 298,
+    "y": 696,
     "w": 290,
     "h": 247
    },
@@ -74,8 +122,8 @@
   },
   "barca_pesca_japonesa": {
    "frame": {
-    "x": 463,
-    "y": 1543,
+    "x": 418,
+    "y": 1154,
     "w": 203,
     "h": 170
    },
@@ -98,8 +146,8 @@
   },
   "barca_pesca_japonesa-equipo": {
    "frame": {
-    "x": 670,
-    "y": 1543,
+    "x": 625,
+    "y": 1154,
     "w": 203,
     "h": 170
    },
@@ -120,10 +168,58 @@
     "y": 0.97
    }
   },
+  "caballo_de_cuerda": {
+   "frame": {
+    "x": 171,
+    "y": 947,
+    "w": 161,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 161,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 161,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "caballo_de_cuerda-equipo": {
+   "frame": {
+    "x": 336,
+    "y": 947,
+    "w": 161,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 161,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 161,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
   "campeon_karakuri": {
    "frame": {
-    "x": 138,
-    "y": 1543,
+    "x": 1596,
+    "y": 947,
     "w": 114,
     "h": 203
    },
@@ -146,8 +242,8 @@
   },
   "campeon_oni": {
    "frame": {
-    "x": 4,
-    "y": 1336,
+    "x": 1558,
+    "y": 696,
     "w": 177,
     "h": 203
    },
@@ -170,8 +266,8 @@
   },
   "campeon_onmyodo": {
    "frame": {
-    "x": 621,
-    "y": 1336,
+    "x": 937,
+    "y": 947,
     "w": 137,
     "h": 203
    },
@@ -194,7 +290,7 @@
   },
   "canon_ozutsu": {
    "frame": {
-    "x": 349,
+    "x": 590,
     "y": 402,
     "w": 289,
     "h": 290
@@ -218,7 +314,7 @@
   },
   "canon_ozutsu-equipo": {
    "frame": {
-    "x": 642,
+    "x": 883,
     "y": 402,
     "w": 289,
     "h": 290
@@ -264,10 +360,58 @@
     "y": 0.97
    }
   },
-  "gran_karakuri": {
+  "farol_errante": {
+   "frame": {
+    "x": 1739,
+    "y": 696,
+    "w": 163,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 163,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 163,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "farol_errante-equipo": {
    "frame": {
     "x": 4,
-    "y": 402,
+    "y": 947,
+    "w": 163,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 163,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 163,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "gran_karakuri": {
+   "frame": {
+    "x": 1506,
+    "y": 4,
     "w": 341,
     "h": 394
    },
@@ -288,10 +432,106 @@
     "y": 0.97
    }
   },
+  "grulla_de_papel": {
+   "frame": {
+    "x": 4,
+    "y": 1154,
+    "w": 203,
+    "h": 175
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 175
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 175
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "grulla_de_papel-equipo": {
+   "frame": {
+    "x": 211,
+    "y": 1154,
+    "w": 203,
+    "h": 175
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 175
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 175
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "kappa": {
+   "frame": {
+    "x": 1348,
+    "y": 947,
+    "w": 120,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 120,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 120,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "kappa-equipo": {
+   "frame": {
+    "x": 1472,
+    "y": 947,
+    "w": 120,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 120,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 120,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
   "karakuri_arquero": {
    "frame": {
-    "x": 762,
-    "y": 1336,
+    "x": 1078,
+    "y": 947,
     "w": 132,
     "h": 203
    },
@@ -314,8 +554,8 @@
   },
   "kitsune": {
    "frame": {
-    "x": 787,
-    "y": 1094,
+    "x": 1375,
+    "y": 696,
     "w": 179,
     "h": 203
    },
@@ -338,8 +578,8 @@
   },
   "monje_ofudas": {
    "frame": {
-    "x": 592,
-    "y": 1094,
+    "x": 1180,
+    "y": 696,
     "w": 191,
     "h": 203
    },
@@ -360,10 +600,58 @@
     "y": 0.97
    }
   },
+  "nave_de_ruedas": {
+   "frame": {
+    "x": 1176,
+    "y": 402,
+    "w": 281,
+    "h": 290
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 281,
+    "h": 290
+   },
+   "sourceSize": {
+    "w": 281,
+    "h": 290
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "nave_de_ruedas-equipo": {
+   "frame": {
+    "x": 1461,
+    "y": 402,
+    "w": 281,
+    "h": 290
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 281,
+    "h": 290
+   },
+   "sourceSize": {
+    "w": 281,
+    "h": 290
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
   "oni_arquero": {
    "frame": {
-    "x": 335,
-    "y": 1336,
+    "x": 651,
+    "y": 947,
     "w": 140,
     "h": 203
    },
@@ -386,8 +674,8 @@
   },
   "oni_kanabo": {
    "frame": {
-    "x": 185,
-    "y": 1336,
+    "x": 501,
+    "y": 947,
     "w": 146,
     "h": 203
    },
@@ -410,8 +698,8 @@
   },
   "oni_lancero": {
    "frame": {
-    "x": 479,
-    "y": 1336,
+    "x": 795,
+    "y": 947,
     "w": 138,
     "h": 203
    },
@@ -434,8 +722,8 @@
   },
   "onmyoji": {
    "frame": {
-    "x": 4,
-    "y": 1543,
+    "x": 1214,
+    "y": 947,
     "w": 130,
     "h": 203
    },
@@ -482,8 +770,8 @@
   },
   "sekibune": {
    "frame": {
-    "x": 4,
-    "y": 1094,
+    "x": 592,
+    "y": 696,
     "w": 290,
     "h": 238
    },
@@ -506,8 +794,8 @@
   },
   "sekibune-equipo": {
    "frame": {
-    "x": 298,
-    "y": 1094,
+    "x": 886,
+    "y": 696,
     "w": 290,
     "h": 238
    },
@@ -530,8 +818,8 @@
   },
   "trabuquete_karakuri": {
    "frame": {
-    "x": 4,
-    "y": 800,
+    "x": 1746,
+    "y": 402,
     "w": 281,
     "h": 290
    },
@@ -551,13 +839,61 @@
     "x": 0.5,
     "y": 0.97
    }
+  },
+  "umibozu": {
+   "frame": {
+    "x": 772,
+    "y": 4,
+    "w": 363,
+    "h": 394
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 363,
+    "h": 394
+   },
+   "sourceSize": {
+    "w": 363,
+    "h": 394
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "umibozu-equipo": {
+   "frame": {
+    "x": 1139,
+    "y": 4,
+    "w": 363,
+    "h": 394
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 363,
+    "h": 394
+   },
+   "sourceSize": {
+    "w": 363,
+    "h": 394
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
   }
  },
  "meta": {
   "image": "japon.webp",
   "format": "RGBA8888",
   "size": {
-   "w": 1024,
+   "w": 2048,
    "h": 2048
   },
   "scale": "1"

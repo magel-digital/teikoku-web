@@ -1,0 +1,61 @@
+{
+ "frames": {
+  "ceto": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 290,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 290,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 290,
+    "h": 279
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "ceto-equipo": {
+   "frame": {
+    "x": 4,
+    "y": 287,
+    "w": 290,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 290,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 290,
+    "h": 279
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  }
+ },
+ "meta": {
+  "image": "atlantes.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 512,
+   "h": 1024
+  },
+  "scale": "1"
+ }
+}

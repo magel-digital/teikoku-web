@@ -1,0 +1,109 @@
+{
+ "frames": {
+  "casa_de_tropa-2": {
+   "frame": {
+    "x": 4,
+    "y": 1383,
+    "w": 348,
+    "h": 341
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 341
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 341
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "ciudadela-conquistada": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 464,
+    "h": 457
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 464,
+    "h": 457
+   },
+   "sourceSize": {
+    "w": 464,
+    "h": 457
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "ciudadela-conquistada-equipo": {
+   "frame": {
+    "x": 4,
+    "y": 465,
+    "w": 464,
+    "h": 457
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 464,
+    "h": 457
+   },
+   "sourceSize": {
+    "w": 464,
+    "h": 457
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "ciudadela-neutral": {
+   "frame": {
+    "x": 4,
+    "y": 926,
+    "w": 464,
+    "h": 453
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 464,
+    "h": 453
+   },
+   "sourceSize": {
+    "w": 464,
+    "h": 453
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  }
+ },
+ "meta": {
+  "image": "atlantes.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 512,
+   "h": 2048
+  },
+  "scale": "1"
+ }
+}

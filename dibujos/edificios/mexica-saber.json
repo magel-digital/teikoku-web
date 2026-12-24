@@ -1,0 +1,349 @@
+{
+ "frames": {
+  "atalaya": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 232,
+    "h": 474
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 474
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 474
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "canteria": {
+   "frame": {
+    "x": 240,
+    "y": 1394,
+    "w": 232,
+    "h": 216
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 216
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 216
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "casa": {
+   "frame": {
+    "x": 4,
+    "y": 1159,
+    "w": 232,
+    "h": 231
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 231
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 231
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "corral": {
+   "frame": {
+    "x": 240,
+    "y": 1159,
+    "w": 232,
+    "h": 230
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 230
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 230
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "dardos": {
+   "frame": {
+    "x": 592,
+    "y": 4,
+    "w": 348,
+    "h": 344
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 344
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 344
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "escuela": {
+   "frame": {
+    "x": 4,
+    "y": 482,
+    "w": 348,
+    "h": 344
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 344
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 344
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "granero": {
+   "frame": {
+    "x": 356,
+    "y": 830,
+    "w": 232,
+    "h": 303
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 303
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 303
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "lenera": {
+   "frame": {
+    "x": 592,
+    "y": 830,
+    "w": 232,
+    "h": 235
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 235
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 235
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "mercado": {
+   "frame": {
+    "x": 4,
+    "y": 830,
+    "w": 348,
+    "h": 325
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 325
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 325
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "milpa": {
+   "frame": {
+    "x": 712,
+    "y": 1159,
+    "w": 232,
+    "h": 222
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 222
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 222
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "mina": {
+   "frame": {
+    "x": 4,
+    "y": 1394,
+    "w": 232,
+    "h": 217
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 217
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 217
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "principal": {
+   "frame": {
+    "x": 356,
+    "y": 482,
+    "w": 348,
+    "h": 339
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 339
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 339
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "puesto": {
+   "frame": {
+    "x": 476,
+    "y": 1159,
+    "w": 232,
+    "h": 223
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 223
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 223
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "templo": {
+   "frame": {
+    "x": 240,
+    "y": 4,
+    "w": 348,
+    "h": 358
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 358
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 358
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  }
+ },
+ "meta": {
+  "image": "mexica-saber.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1024,
+   "h": 2048
+  },
+  "scale": "1"
+ }
+}
