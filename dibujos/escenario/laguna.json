@@ -1,0 +1,358 @@
+{
+ "estilo": "laguna",
+ "fondo": "#0f2a1c",
+ "hoja": "laguna-piezas.json",
+ "suelos": {
+  "suelo": {
+   "imagen": "laguna-suelo.webp",
+   "casillas": 8,
+   "tono": [
+    58,
+    112,
+    34
+   ]
+  },
+  "orilla": {
+   "imagen": "laguna-orilla.webp",
+   "casillas": 6,
+   "tono": [
+    188,
+    166,
+    116
+   ]
+  },
+  "bosque": {
+   "imagen": "laguna-bosque.webp",
+   "casillas": 8,
+   "tono": [
+    14,
+    50,
+    30
+   ]
+  },
+  "roca": {
+   "imagen": "laguna-roca.webp",
+   "casillas": 6,
+   "tono": [
+    104,
+    98,
+    90
+   ]
+  },
+  "agua": {
+   "imagen": "laguna-agua.webp",
+   "casillas": 9,
+   "tono": [
+    2,
+    114,
+    118
+   ]
+  },
+  "vado": {
+   "imagen": "laguna-vado.webp",
+   "casillas": 5,
+   "tono": [
+    104,
+    178,
+    160
+   ]
+  }
+ },
+ "paleta": {
+  "manchas": [
+   [
+    96,
+    142,
+    40
+   ],
+   [
+    30,
+    84,
+    40
+   ]
+  ],
+  "orilla": [
+   98,
+   116,
+   60
+  ],
+  "playa": 0,
+  "talud": [
+   70,
+   74,
+   48
+  ],
+  "meseta": 0,
+  "aguaSomera": [
+   60,
+   186,
+   170
+  ],
+  "anchoSomera": 0.95,
+  "fondoDeBosque": [
+   8,
+   28,
+   22
+  ]
+ },
+ "piezas": {
+  "ahuehuete": {
+   "ancho": 2.05,
+   "tumbada": false
+  },
+  "ahuehuete-inclinado": {
+   "ancho": 2.05,
+   "tumbada": false
+  },
+  "arbusto": {
+   "ancho": 0.6,
+   "tumbada": false
+  },
+  "bayas": {
+   "ancho": 0.98,
+   "tumbada": false
+  },
+  "bayas-agotadas": {
+   "ancho": 0.92,
+   "tumbada": false
+  },
+  "cantera-agotada": {
+   "ancho": 1.3,
+   "tumbada": false
+  },
+  "cantera-llena": {
+   "ancho": 1.4,
+   "tumbada": false
+  },
+  "cantera-media": {
+   "ancho": 1.4,
+   "tumbada": false
+  },
+  "estela": {
+   "ancho": 1.15,
+   "tumbada": false
+  },
+  "flores": {
+   "ancho": 0.45,
+   "tumbada": false
+  },
+  "guajolotes": {
+   "ancho": 1.2,
+   "tumbada": false
+  },
+  "juncos": {
+   "ancho": 0.68,
+   "tumbada": false
+  },
+  "juncos-anchos": {
+   "ancho": 1.1,
+   "tumbada": false
+  },
+  "nenufares": {
+   "ancho": 0.95,
+   "tumbada": true
+  },
+  "nenufares-sin-flor": {
+   "ancho": 0.85,
+   "tumbada": true
+  },
+  "obsidiana-agotada": {
+   "ancho": 1.3,
+   "tumbada": false
+  },
+  "obsidiana-llena": {
+   "ancho": 1.35,
+   "tumbada": false
+  },
+  "obsidiana-media": {
+   "ancho": 1.35,
+   "tumbada": false
+  },
+  "pesca": {
+   "ancho": 1.4,
+   "tumbada": true
+  },
+  "pesca-agotada": {
+   "ancho": 1.1,
+   "tumbada": true
+  },
+  "piedras": {
+   "ancho": 0.6,
+   "tumbada": false
+  },
+  "piedras-de-orilla": {
+   "ancho": 0.95,
+   "tumbada": false
+  },
+  "puente": {
+   "ancho": 4,
+   "tumbada": true
+  },
+  "puente-vertical": {
+   "ancho": 1.36,
+   "tumbada": true
+  },
+  "risco": {
+   "ancho": 1.8,
+   "tumbada": false
+  },
+  "sauce": {
+   "ancho": 1.75,
+   "tumbada": false
+  },
+  "sierra-centro": {
+   "ancho": 3.5,
+   "tumbada": false
+  },
+  "sierra-derecha": {
+   "ancho": 2.1,
+   "tumbada": false
+  },
+  "sierra-falda": {
+   "ancho": 2.6,
+   "tumbada": false
+  },
+  "sierra-izquierda": {
+   "ancho": 2.1,
+   "tumbada": false
+  },
+  "tocones": {
+   "ancho": 0.9,
+   "tumbada": false
+  },
+  "venados": {
+   "ancho": 1.35,
+   "tumbada": false
+  }
+ },
+ "bosque": {
+  "dentro": [
+   "ahuehuete",
+   "ahuehuete",
+   "ahuehuete-inclinado"
+  ],
+  "linde": [
+   "ahuehuete",
+   "ahuehuete-inclinado",
+   "sauce"
+  ]
+ },
+ "montana": {
+  "izquierda": "sierra-izquierda",
+  "centro": [
+   "sierra-centro"
+  ],
+  "derecha": "sierra-derecha",
+  "falda": [
+   "sierra-falda"
+  ],
+  "suelta": [
+   "risco",
+   "sierra-falda"
+  ]
+ },
+ "recursos": {
+  "arbol": {
+   "lleno": [],
+   "medio": [],
+   "agotado": [
+    "tocones"
+   ]
+  },
+  "bayas": {
+   "lleno": [
+    "bayas"
+   ],
+   "medio": [
+    "bayas"
+   ],
+   "agotado": [
+    "bayas-agotadas"
+   ]
+  },
+  "caza": {
+   "lleno": [
+    "venados",
+    "guajolotes"
+   ],
+   "medio": [
+    "venados",
+    "guajolotes"
+   ],
+   "agotado": []
+  },
+  "pesca": {
+   "lleno": [
+    "pesca"
+   ],
+   "medio": [
+    "pesca"
+   ],
+   "agotado": [
+    "pesca-agotada"
+   ]
+  },
+  "piedra": {
+   "lleno": [
+    "cantera-llena"
+   ],
+   "medio": [
+    "cantera-media"
+   ],
+   "agotado": [
+    "cantera-agotada"
+   ]
+  },
+  "obsidiana": {
+   "lleno": [
+    "obsidiana-llena"
+   ],
+   "medio": [
+    "obsidiana-media"
+   ],
+   "agotado": [
+    "obsidiana-agotada"
+   ]
+  }
+ },
+ "adornos": {
+  "flores": [
+   "flores"
+  ],
+  "mata": [
+   "arbusto"
+  ],
+  "piedrecitas": [
+   "piedras",
+   "piedras-de-orilla"
+  ],
+  "juncos": [
+   "juncos",
+   "juncos-anchos"
+  ],
+  "nenufares": [
+   "nenufares",
+   "nenufares-sin-flor",
+   "nenufares-sin-flor"
+  ]
+ },
+ "lugares": {
+  "santuario": [
+   "estela"
+  ]
+ },
+ "puente": {
+  "horizontal": {
+   "dibujo": "puente",
+   "largo": 4,
+   "inicio": 0.29,
+   "fin": 0.72
+  },
+  "vertical": {
+   "dibujo": "puente-vertical",
+   "largo": 3.03,
+   "inicio": 0.28,
+   "fin": 0.7
+  }
+ }
+}

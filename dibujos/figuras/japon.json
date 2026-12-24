@@ -1,0 +1,565 @@
+{
+ "frames": {
+  "ashigaru_resortes": {
+   "frame": {
+    "x": 256,
+    "y": 1543,
+    "w": 203,
+    "h": 201
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 201
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 201
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "barca_pasaje_japonesa": {
+   "frame": {
+    "x": 289,
+    "y": 800,
+    "w": 290,
+    "h": 247
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 290,
+    "h": 247
+   },
+   "sourceSize": {
+    "w": 290,
+    "h": 247
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "barca_pasaje_japonesa-equipo": {
+   "frame": {
+    "x": 583,
+    "y": 800,
+    "w": 290,
+    "h": 247
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 290,
+    "h": 247
+   },
+   "sourceSize": {
+    "w": 290,
+    "h": 247
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "barca_pesca_japonesa": {
+   "frame": {
+    "x": 463,
+    "y": 1543,
+    "w": 203,
+    "h": 170
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 170
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 170
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "barca_pesca_japonesa-equipo": {
+   "frame": {
+    "x": 670,
+    "y": 1543,
+    "w": 203,
+    "h": 170
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 203,
+    "h": 170
+   },
+   "sourceSize": {
+    "w": 203,
+    "h": 170
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "campeon_karakuri": {
+   "frame": {
+    "x": 138,
+    "y": 1543,
+    "w": 114,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "campeon_oni": {
+   "frame": {
+    "x": 4,
+    "y": 1336,
+    "w": 177,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 177,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 177,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "campeon_onmyodo": {
+   "frame": {
+    "x": 621,
+    "y": 1336,
+    "w": 137,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 137,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 137,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "canon_ozutsu": {
+   "frame": {
+    "x": 349,
+    "y": 402,
+    "w": 289,
+    "h": 290
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 289,
+    "h": 290
+   },
+   "sourceSize": {
+    "w": 289,
+    "h": 290
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "canon_ozutsu-equipo": {
+   "frame": {
+    "x": 642,
+    "y": 402,
+    "w": 289,
+    "h": 290
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 289,
+    "h": 290
+   },
+   "sourceSize": {
+    "w": 289,
+    "h": 290
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "dragon_de_las_nubes": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 385,
+    "h": 394
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 385,
+    "h": 394
+   },
+   "sourceSize": {
+    "w": 385,
+    "h": 394
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "gran_karakuri": {
+   "frame": {
+    "x": 4,
+    "y": 402,
+    "w": 341,
+    "h": 394
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 341,
+    "h": 394
+   },
+   "sourceSize": {
+    "w": 341,
+    "h": 394
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "karakuri_arquero": {
+   "frame": {
+    "x": 762,
+    "y": 1336,
+    "w": 132,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 132,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 132,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "kitsune": {
+   "frame": {
+    "x": 787,
+    "y": 1094,
+    "w": 179,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 179,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 179,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "monje_ofudas": {
+   "frame": {
+    "x": 592,
+    "y": 1094,
+    "w": 191,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 191,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 191,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "oni_arquero": {
+   "frame": {
+    "x": 335,
+    "y": 1336,
+    "w": 140,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 140,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "oni_kanabo": {
+   "frame": {
+    "x": 185,
+    "y": 1336,
+    "w": 146,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 146,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 146,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "oni_lancero": {
+   "frame": {
+    "x": 479,
+    "y": 1336,
+    "w": 138,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 138,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 138,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "onmyoji": {
+   "frame": {
+    "x": 4,
+    "y": 1543,
+    "w": 130,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "rey_oni": {
+   "frame": {
+    "x": 393,
+    "y": 4,
+    "w": 375,
+    "h": 394
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 394
+   },
+   "sourceSize": {
+    "w": 375,
+    "h": 394
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "sekibune": {
+   "frame": {
+    "x": 4,
+    "y": 1094,
+    "w": 290,
+    "h": 238
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 290,
+    "h": 238
+   },
+   "sourceSize": {
+    "w": 290,
+    "h": 238
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "sekibune-equipo": {
+   "frame": {
+    "x": 298,
+    "y": 1094,
+    "w": 290,
+    "h": 238
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 290,
+    "h": 238
+   },
+   "sourceSize": {
+    "w": 290,
+    "h": 238
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "trabuquete_karakuri": {
+   "frame": {
+    "x": 4,
+    "y": 800,
+    "w": 281,
+    "h": 290
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 281,
+    "h": 290
+   },
+   "sourceSize": {
+    "w": 281,
+    "h": 290
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  }
+ },
+ "meta": {
+  "image": "japon.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1024,
+   "h": 2048
+  },
+  "scale": "1"
+ }
+}
