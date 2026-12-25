@@ -386,7 +386,7 @@
   },
   "canon_ozutsu": {
    "frame": {
-    "x": 1710,
+    "x": 1688,
     "y": 402,
     "w": 257,
     "h": 290
@@ -436,7 +436,7 @@
    "frame": {
     "x": 594,
     "y": 402,
-    "w": 283,
+    "w": 272,
     "h": 290
    },
    "rotated": false,
@@ -444,11 +444,11 @@
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 283,
+    "w": 272,
     "h": 290
    },
    "sourceSize": {
-    "w": 283,
+    "w": 272,
     "h": 290
    },
    "anchor": {
@@ -458,9 +458,9 @@
   },
   "carro_tortuga-equipo": {
    "frame": {
-    "x": 881,
+    "x": 870,
     "y": 402,
-    "w": 283,
+    "w": 272,
     "h": 290
    },
    "rotated": false,
@@ -468,11 +468,11 @@
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 283,
+    "w": 272,
     "h": 290
    },
    "sourceSize": {
-    "w": 283,
+    "w": 272,
     "h": 290
    },
    "anchor": {
@@ -1274,7 +1274,7 @@
   },
   "trabuquete_karakuri": {
    "frame": {
-    "x": 1168,
+    "x": 1146,
     "y": 402,
     "w": 267,
     "h": 290
@@ -1298,7 +1298,7 @@
   },
   "trabuquete_karakuri-equipo": {
    "frame": {
-    "x": 1439,
+    "x": 1417,
     "y": 402,
     "w": 267,
     "h": 290
