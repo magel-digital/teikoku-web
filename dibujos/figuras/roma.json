@@ -818,7 +818,7 @@
   },
   "hechicera": {
    "frame": {
-    "x": 1338,
+    "x": 1572,
     "y": 1595,
     "w": 92,
     "h": 203
@@ -842,7 +842,7 @@
   },
   "hechicera-equipo": {
    "frame": {
-    "x": 1434,
+    "x": 1668,
     "y": 1595,
     "w": 92,
     "h": 203
@@ -1001,6 +1001,54 @@
    },
    "sourceSize": {
     "w": 129,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "medicus": {
+   "frame": {
+    "x": 1338,
+    "y": 1595,
+    "w": 113,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 113,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 113,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "medicus-equipo": {
+   "frame": {
+    "x": 1455,
+    "y": 1595,
+    "w": 113,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 113,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 113,
     "h": 203
    },
    "anchor": {

@@ -864,6 +864,54 @@
     "y": 0.97
    }
   },
+  "laeknir": {
+   "frame": {
+    "x": 1716,
+    "y": 1452,
+    "w": 103,
+    "h": 185
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 103,
+    "h": 185
+   },
+   "sourceSize": {
+    "w": 103,
+    "h": 185
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "laeknir-equipo": {
+   "frame": {
+    "x": 1823,
+    "y": 1452,
+    "w": 103,
+    "h": 185
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 103,
+    "h": 185
+   },
+   "sourceSize": {
+    "w": 103,
+    "h": 185
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
   "lancero_con_coraza": {
    "frame": {
     "x": 522,

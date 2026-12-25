@@ -290,7 +290,7 @@
   },
   "arquero_hueso": {
    "frame": {
-    "x": 385,
+    "x": 643,
     "y": 1709,
     "w": 118,
     "h": 203
@@ -314,7 +314,7 @@
   },
   "arquero_hueso-equipo": {
    "frame": {
-    "x": 507,
+    "x": 765,
     "y": 1709,
     "w": 118,
     "h": 203
@@ -1058,7 +1058,7 @@
   },
   "jinete_aguila": {
    "frame": {
-    "x": 629,
+    "x": 887,
     "y": 1709,
     "w": 203,
     "h": 180
@@ -1082,7 +1082,7 @@
   },
   "jinete_aguila-equipo": {
    "frame": {
-    "x": 836,
+    "x": 1094,
     "y": 1709,
     "w": 203,
     "h": 180
@@ -1154,7 +1154,7 @@
   },
   "moctezuma": {
    "frame": {
-    "x": 133,
+    "x": 391,
     "y": 1709,
     "w": 122,
     "h": 203
@@ -1178,7 +1178,7 @@
   },
   "moctezuma-equipo": {
    "frame": {
-    "x": 259,
+    "x": 517,
     "y": 1709,
     "w": 122,
     "h": 203
@@ -1481,6 +1481,54 @@
    },
    "sourceSize": {
     "w": 136,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "ticitl": {
+   "frame": {
+    "x": 133,
+    "y": 1709,
+    "w": 125,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "ticitl-equipo": {
+   "frame": {
+    "x": 262,
+    "y": 1709,
+    "w": 125,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 125,
     "h": 203
    },
    "anchor": {

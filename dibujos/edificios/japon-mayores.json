@@ -1,0 +1,445 @@
+{
+ "frames": {
+  "calzada-1": {
+   "frame": {
+    "x": 708,
+    "y": 700,
+    "w": 264,
+    "h": 264
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 264,
+    "h": 264
+   },
+   "sourceSize": {
+    "w": 264,
+    "h": 264
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.5
+   }
+  },
+  "dojo-1": {
+   "frame": {
+    "x": 4,
+    "y": 700,
+    "w": 348,
+    "h": 297
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 297
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 297
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "dojo-1-equipo": {
+   "frame": {
+    "x": 356,
+    "y": 700,
+    "w": 348,
+    "h": 297
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 297
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 297
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "dojo-2": {
+   "frame": {
+    "x": 356,
+    "y": 359,
+    "w": 348,
+    "h": 334
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 334
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 334
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "dojo-2-equipo": {
+   "frame": {
+    "x": 708,
+    "y": 359,
+    "w": 348,
+    "h": 334
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 334
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 334
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "enfermeria-1": {
+   "frame": {
+    "x": 1448,
+    "y": 700,
+    "w": 232,
+    "h": 226
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 226
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 226
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "enfermeria-1-equipo": {
+   "frame": {
+    "x": 1684,
+    "y": 700,
+    "w": 232,
+    "h": 226
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 226
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 226
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "enfermeria-2": {
+   "frame": {
+    "x": 976,
+    "y": 700,
+    "w": 232,
+    "h": 237
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 237
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 237
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "enfermeria-2-equipo": {
+   "frame": {
+    "x": 1212,
+    "y": 700,
+    "w": 232,
+    "h": 237
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 237
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 237
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "maravilla-1": {
+   "frame": {
+    "x": 708,
+    "y": 4,
+    "w": 348,
+    "h": 338
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 338
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 338
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "maravilla-1-equipo": {
+   "frame": {
+    "x": 1060,
+    "y": 4,
+    "w": 348,
+    "h": 338
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 338
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 338
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "maravilla-2": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 348,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 351
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "maravilla-2-equipo": {
+   "frame": {
+    "x": 356,
+    "y": 4,
+    "w": 348,
+    "h": 351
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 351
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 351
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "trampa-1": {
+   "frame": {
+    "x": 4,
+    "y": 1001,
+    "w": 174,
+    "h": 104
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 174,
+    "h": 104
+   },
+   "sourceSize": {
+    "w": 174,
+    "h": 104
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "universidad-1": {
+   "frame": {
+    "x": 1060,
+    "y": 359,
+    "w": 348,
+    "h": 330
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 330
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 330
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "universidad-1-equipo": {
+   "frame": {
+    "x": 1412,
+    "y": 359,
+    "w": 348,
+    "h": 330
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 330
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 330
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "universidad-2": {
+   "frame": {
+    "x": 1412,
+    "y": 4,
+    "w": 348,
+    "h": 337
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 337
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 337
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  },
+  "universidad-2-equipo": {
+   "frame": {
+    "x": 4,
+    "y": 359,
+    "w": 348,
+    "h": 337
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 337
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 337
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1
+   }
+  }
+ },
+ "meta": {
+  "image": "japon-mayores.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 2048,
+   "h": 2048
+  },
+  "scale": "1"
+ }
+}
