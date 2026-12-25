@@ -74,7 +74,7 @@
   },
   "arquero_de_hielo": {
    "frame": {
-    "x": 187,
+    "x": 379,
     "y": 1367,
     "w": 175,
     "h": 203
@@ -98,8 +98,8 @@
   },
   "ballestero": {
    "frame": {
-    "x": 1774,
-    "y": 1094,
+    "x": 196,
+    "y": 1367,
     "w": 179,
     "h": 203
    },
@@ -122,7 +122,7 @@
   },
   "campeon_fragua": {
    "frame": {
-    "x": 366,
+    "x": 558,
     "y": 1367,
     "w": 168,
     "h": 203
@@ -146,7 +146,7 @@
   },
   "campeon_invierno": {
    "frame": {
-    "x": 710,
+    "x": 1240,
     "y": 1367,
     "w": 149,
     "h": 203
@@ -170,7 +170,7 @@
   },
   "campeon_volvas": {
    "frame": {
-    "x": 1307,
+    "x": 1837,
     "y": 1367,
     "w": 138,
     "h": 203
@@ -194,22 +194,22 @@
   },
   "cuervo": {
    "frame": {
-    "x": 1677,
-    "y": 1367,
-    "w": 203,
-    "h": 191
+    "x": 1774,
+    "y": 1094,
+    "w": 188,
+    "h": 203
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 203,
-    "h": 191
+    "w": 188,
+    "h": 203
    },
    "sourceSize": {
-    "w": 203,
-    "h": 191
+    "w": 188,
+    "h": 203
    },
    "anchor": {
     "x": 0.5,
@@ -219,21 +219,21 @@
   "cuervo-equipo": {
    "frame": {
     "x": 4,
-    "y": 1574,
-    "w": 203,
-    "h": 191
+    "y": 1367,
+    "w": 188,
+    "h": 203
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 203,
-    "h": 191
+    "w": 188,
+    "h": 203
    },
    "sourceSize": {
-    "w": 203,
-    "h": 191
+    "w": 188,
+    "h": 203
    },
    "anchor": {
     "x": 0.5,
@@ -338,7 +338,7 @@
   },
   "faering": {
    "frame": {
-    "x": 211,
+    "x": 508,
     "y": 1574,
     "w": 203,
     "h": 185
@@ -362,7 +362,7 @@
   },
   "faering-equipo": {
    "frame": {
-    "x": 418,
+    "x": 715,
     "y": 1574,
     "w": 203,
     "h": 185
@@ -410,7 +410,7 @@
   },
   "guerrero_de_escarcha": {
    "frame": {
-    "x": 538,
+    "x": 730,
     "y": 1367,
     "w": 168,
     "h": 203
@@ -480,9 +480,57 @@
     "y": 0.97
    }
   },
+  "jinete_de_la_caceria": {
+   "frame": {
+    "x": 4,
+    "y": 1574,
+    "w": 134,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "jinete_de_la_caceria-equipo": {
+   "frame": {
+    "x": 142,
+    "y": 1574,
+    "w": 134,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
   "jotunn": {
    "frame": {
-    "x": 724,
+    "x": 4,
     "y": 402,
     "w": 328,
     "h": 394
@@ -554,7 +602,7 @@
   },
   "lancero_con_coraza": {
    "frame": {
-    "x": 1163,
+    "x": 1693,
     "y": 1367,
     "w": 140,
     "h": 203
@@ -578,7 +626,7 @@
   },
   "lancero_de_escarcha": {
    "frame": {
-    "x": 1015,
+    "x": 1545,
     "y": 1367,
     "w": 144,
     "h": 203
@@ -602,8 +650,8 @@
   },
   "lancero_runico": {
    "frame": {
-    "x": 1449,
-    "y": 1367,
+    "x": 280,
+    "y": 1574,
     "w": 110,
     "h": 203
    },
@@ -626,8 +674,8 @@
   },
   "lancero_runico-equipo": {
    "frame": {
-    "x": 1563,
-    "y": 1367,
+    "x": 394,
+    "y": 1574,
     "w": 110,
     "h": 203
    },
@@ -650,7 +698,7 @@
   },
   "langskip": {
    "frame": {
-    "x": 1056,
+    "x": 960,
     "y": 402,
     "w": 394,
     "h": 381
@@ -674,7 +722,7 @@
   },
   "langskip-equipo": {
    "frame": {
-    "x": 1454,
+    "x": 1358,
     "y": 402,
     "w": 394,
     "h": 381
@@ -842,9 +890,9 @@
   },
   "serpiente_del_mundo": {
    "frame": {
-    "x": 4,
+    "x": 336,
     "y": 402,
-    "w": 356,
+    "w": 308,
     "h": 394
    },
    "rotated": false,
@@ -852,11 +900,11 @@
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 356,
+    "w": 308,
     "h": 394
    },
    "sourceSize": {
-    "w": 356,
+    "w": 308,
     "h": 394
    },
    "anchor": {
@@ -866,9 +914,9 @@
   },
   "serpiente_del_mundo-equipo": {
    "frame": {
-    "x": 364,
+    "x": 648,
     "y": 402,
-    "w": 356,
+    "w": 308,
     "h": 394
    },
    "rotated": false,
@@ -876,11 +924,11 @@
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 356,
+    "w": 308,
     "h": 394
    },
    "sourceSize": {
-    "w": 356,
+    "w": 308,
     "h": 394
    },
    "anchor": {
@@ -938,7 +986,7 @@
   },
   "ulfhednar": {
    "frame": {
-    "x": 863,
+    "x": 1393,
     "y": 1367,
     "w": 148,
     "h": 203
@@ -962,9 +1010,9 @@
   },
   "valquiria": {
    "frame": {
-    "x": 4,
+    "x": 902,
     "y": 1367,
-    "w": 179,
+    "w": 165,
     "h": 203
    },
    "rotated": false,
@@ -972,11 +1020,35 @@
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 179,
+    "w": 165,
     "h": 203
    },
    "sourceSize": {
-    "w": 179,
+    "w": 165,
+    "h": 203
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.97
+   }
+  },
+  "valquiria-equipo": {
+   "frame": {
+    "x": 1071,
+    "y": 1367,
+    "w": 165,
+    "h": 203
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 203
+   },
+   "sourceSize": {
+    "w": 165,
     "h": 203
    },
    "anchor": {
